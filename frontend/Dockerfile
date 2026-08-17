@@ -19,8 +19,8 @@ WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 
-# Pass public build-time environment variables
-ARG NEXT_PUBLIC_API_URL=https://api.cybersecuregpt.com
+# Pass public build-time environment variables (Empty default enables same-origin /api proxying via Nginx)
+ARG NEXT_PUBLIC_API_URL=""
 ENV NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV NODE_ENV=production

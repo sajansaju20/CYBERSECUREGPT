@@ -38,6 +38,10 @@ class Settings(BaseSettings):
     MAX_PROMPT_CHARS: int = 4000
     CTF_MAX_CONTEXT_CHARS: int = 2500
 
+    # Database & Session Storage
+    MONGO_URI: str = "mongodb://mongodb:27017"
+    MONGO_DB: str = "cybersecuregpt"
+
     # RAG & Knowledge Base Configuration (Local-First ChromaDB)
     RAG_ENABLED: bool = True
     CHROMA_PERSIST_DIRECTORY: str = "./data/chroma"

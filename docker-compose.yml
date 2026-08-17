@@ -25,12 +25,12 @@ services:
       context: ./frontend
       dockerfile: Dockerfile
       args:
-        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-https://api.cybersecuregpt.com}
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-}
     container_name: cybersecuregpt_frontend
     restart: unless-stopped
     environment:
       - NODE_ENV=production
-      - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-https://api.cybersecuregpt.com}
+      - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-}
     expose:
       - "3000"
     depends_on:
@@ -54,8 +54,8 @@ services:
       - DEBUG=False
       - HOST=0.0.0.0
       - PORT=8000
-      - FRONTEND_URL=${FRONTEND_URL:-https://cybersecuregpt.com}
-      - CORS_ORIGINS=${CORS_ORIGINS:-https://cybersecuregpt.com,https://api.cybersecuregpt.com,http://localhost}
+      - FRONTEND_URL=${FRONTEND_URL:-}
+      - CORS_ORIGINS=${CORS_ORIGINS:-*}
       - LLM_PROVIDER=ollama
       - OLLAMA_HOST=http://ollama:11434
       - OLLAMA_MODEL=${OLLAMA_MODEL:-qwen2.5:7b}
