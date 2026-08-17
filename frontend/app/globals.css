@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+/* ==========================================================
+   CyberSecureGPT Global Visual Design System
+   "Learn. Investigate. Defend."
+========================================================== */
+
+:root {
+  --bg-primary: #050505;
+  --bg-secondary: #0b0b0f;
+  --bg-surface: #101014;
+  --bg-glass: rgba(255, 255, 255, 0.04);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+
+  --accent-purple: #a855f7;
+  --accent-violet: #7c3aed;
+  --accent-cyan: #00d9ff;
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #050505;
+  color: #f5f5f5;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  overflow-x: hidden;
+}
+
+/* Precision Selection */
+::selection {
+  background: rgba(168, 85, 247, 0.35);
+  color: #ffffff;
+}
+
+/* Minimal Dark Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.4);
+}
+
+/* Ambient Radial Glows */
+.ambient-glow {
+  background-image: radial-gradient(circle at center, rgba(168, 85, 247, 0.08), transparent 65%);
+}
+
+.ambient-glow-top {
+  background-image: radial-gradient(circle at 50% 10%, rgba(168, 85, 247, 0.06), transparent 50%);
+}
+
+/* Glassmorphism & Cyber Utility Tokens */
+.glass-panel {
+  background: rgba(16, 16, 20, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-input {
+  background: rgba(13, 13, 22, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cyber-glow-purple {
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.2);
+}
+
+.cyber-glow-cyan {
+  box-shadow: 0 0 25px rgba(0, 217, 255, 0.2);
+}
